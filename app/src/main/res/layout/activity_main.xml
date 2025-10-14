@@ -62,17 +62,17 @@
                 android:fontFamily="@font/title_font"
                 android:textColor="#ffff"
                 android:layout_marginLeft="30dp"
-                android:layout_marginTop="20dp"
+                android:layout_marginTop="25dp"
                 android:textSize="34dp"/>
 
             <EditText
                 android:drawableStart="@drawable/flag"
-                android:id="@+id/edit_phonenumber"
+                android:id="@+id/edit_phonenumber_login"
                 android:layout_width="350dp"
                 android:drawablePadding="10dp"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
-                android:padding="13dp"
+                android:padding="15dp"
                 android:fontFamily="@font/regular_font"
                 android:textSize="20dp"
                 android:background="@drawable/edittext"
@@ -82,7 +82,7 @@
 
             <EditText
                 android:inputType="textPassword"
-                android:id="@+id/edit_password"
+                android:id="@+id/edit_password_login"
                 android:layout_width="350dp"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
@@ -95,6 +95,7 @@
                 android:textColorHint="#ADC4E5"/>
 
             <Button
+                android:id="@+id/btn_login"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
@@ -110,6 +111,7 @@
                 android:fontFamily="@font/regular_font" />
 
             <TextView
+                android:id="@+id/navi_forgotpass"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:textColor="#ffff"
@@ -135,6 +137,7 @@
                     android:layout_gravity="center"
                     android:fontFamily="@font/regular_font"/>
                 <TextView
+                    android:id="@+id/navi_register"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Register"
